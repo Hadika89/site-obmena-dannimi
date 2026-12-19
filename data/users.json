@@ -1,0 +1,10 @@
+[
+  {
+    "id": "feb2a1ec-bcb0-4ad0-b570-c946df648227",
+    "name": "Эльвина",
+    "email": "mukhamadiyeva.08@mail.ru",
+    "passwordHash": "$2a$12$e58u/QJ/GFrNo8bctZYHWuqPUJLOMWhNy8Ou3KXTPaiVHROVfXLhW",
+    "role": "admin",
+    "createdAt": "2026-12-17T12:49:27.539Z"
+  }
+]

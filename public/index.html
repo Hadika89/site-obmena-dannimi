@@ -1,0 +1,487 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Обмен конспектами и учебными материалами между студентами.">
+
+    <title>Учебные материалы</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="topbar">
+
+        <a
+            class="brand"
+            href="#"
+            data-view="home"
+            aria-label="Учебные материалы — главная"
+        >
+            Учебные материалы
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Открыть меню"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+            <button class="nav-link active" data-view="home">
+                Главная
+            </button>
+
+            <button class="nav-link" data-view="library">
+                Материалы
+            </button>
+
+            <button class="nav-link" data-view="upload">
+                Добавить материал
+            </button>
+
+            <button
+                class="nav-link hidden"
+                id="moderationNav"
+                data-view="moderation"
+            >
+                Модерация
+            </button>
+        </nav>
+
+        <div class="top-actions">
+            <button class="text-button" id="loginOpen">
+                Войти
+            </button>
+
+            <button class="primary-button compact" id="registerOpen">
+                Регистрация
+            </button>
+
+            <button
+                class="profile-button hidden"
+                id="profileButton"
+                aria-label="Профиль"
+            >
+                П
+            </button>
+        </div>
+
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+
+        <!-- Главная страница -->
+        <section class="view active" id="view-home">
+
+            <div class="hero">
+                <div class="eyebrow">
+                    ОБМЕН УЧЕБНЫМИ МАТЕРИАЛАМИ
+                </div>
+
+                <h1>
+                    Учебные материалы<br>
+                    в одном месте
+                </h1>
+
+                <p>
+                    Находи конспекты, делись своими записями
+                    и помогай другим студентам готовиться к занятиям.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="primary-button" data-view="library">
+                        Перейти к материалам
+                    </button>
+
+                    <button class="secondary-button" data-view="upload">
+                        Добавить материал
+                    </button>
+                </div>
+            </div>
+
+            <section class="content-section">
+
+                <div class="section-title">
+                    <div>
+                        <div class="eyebrow">
+                            БИБЛИОТЕКА
+                        </div>
+
+                        <h2>Недавно добавленные</h2>
+                    </div>
+
+                    <button class="text-button" data-view="library">
+                        Все материалы →
+                    </button>
+                </div>
+
+                <div class="material-grid" id="featuredMaterials">
+                    <div class="empty-state">
+                        Загрузка материалов…
+                    </div>
+                </div>
+
+            </section>
+        </section>
+
+        <!-- Библиотека материалов -->
+        <section class="view page-view" id="view-library">
+
+            <div class="page-heading">
+                <div class="eyebrow">
+                    БИБЛИОТЕКА
+                </div>
+
+                <h1>Учебные материалы</h1>
+
+                <p>
+                    Поиск конспектов и файлов, опубликованных студентами.
+                </p>
+            </div>
+
+            <div class="search-panel">
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Поиск по названию, теме или слову"
+                    aria-label="Поиск"
+                >
+
+                <select
+                    id="disciplineFilter"
+                    aria-label="Фильтр по дисциплине"
+                >
+                    <option value="">Все дисциплины</option>
+                </select>
+
+                <button class="primary-button" id="searchButton">
+                    Найти
+                </button>
+
+                <button class="secondary-button" id="clearSearch">
+                    Сбросить
+                </button>
+
+            </div>
+
+            <div class="results-meta">
+                <span id="resultsCount">Материалы</span>
+            </div>
+
+            <div class="material-grid" id="libraryMaterials">
+                <div class="empty-state">
+                    Загрузка библиотеки…
+                </div>
+            </div>
+
+            <div class="pagination" id="pagination"></div>
+
+        </section>
+
+        <!-- Добавление материала -->
+        <section class="view page-view" id="view-upload">
+
+            <div class="page-heading">
+                <div class="eyebrow">
+                    ДОБАВЛЕНИЕ
+                </div>
+
+                <h1>Поделиться материалом</h1>
+
+                <p>
+                    Заполни информацию и отправь файл на проверку модератору.
+                </p>
+            </div>
+
+            <form class="form-panel" id="uploadForm">
+
+                <label class="field">
+                    Название материала
+
+                    <input
+                        name="title"
+                        required
+                        maxlength="120"
+                        placeholder="Например, Основы баз данных"
+                    >
+                </label>
+
+                <div class="form-row">
+
+                    <label class="field">
+                        Дисциплина
+
+                        <input
+                            name="discipline"
+                            required
+                            maxlength="80"
+                            placeholder="Информатика"
+                        >
+                    </label>
+
+                    <label class="field">
+                        Тема
+
+                        <input
+                            name="topic"
+                            required
+                            maxlength="120"
+                            placeholder="Реляционные модели"
+                        >
+                    </label>
+
+                </div>
+
+                <label class="field">
+                    Описание
+
+                    <textarea
+                        name="description"
+                        rows="4"
+                        maxlength="500"
+                        placeholder="Кратко опиши содержание материала"
+                    ></textarea>
+                </label>
+
+                <label class="field">
+                    Ключевые слова
+
+                    <input
+                        name="keywords"
+                        maxlength="200"
+                        placeholder="SQL, таблицы, связи"
+                    >
+                </label>
+
+                <label class="field">
+                    Файл
+
+                    <span class="field-hint">
+                        PDF, DOCX или TXT, не более 20 МБ
+                    </span>
+
+                    <input
+                        type="file"
+                        id="fileInput"
+                        name="file"
+                        accept=".pdf,.docx,.txt"
+                        required
+                    >
+                </label>
+
+                <p
+                    class="form-message"
+                    id="uploadMessage"
+                    aria-live="polite"
+                ></p>
+
+                <button class="primary-button" type="submit">
+                    Отправить на модерацию
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Модерация -->
+        <section class="view page-view" id="view-moderation">
+
+            <div class="page-heading">
+                <div class="eyebrow">
+                    РАЗДЕЛ МОДЕРАТОРА
+                </div>
+
+                <h1>Модерация материалов</h1>
+
+                <p>
+                    Проверь информацию и файл перед публикацией в библиотеке.
+                </p>
+            </div>
+
+            <div class="moderation-list" id="moderationList">
+                <div class="empty-state">
+                    Загрузка очереди…
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Профиль -->
+        <section class="view page-view" id="view-profile">
+
+            <div class="page-heading">
+                <div class="eyebrow">
+                    ЛИЧНЫЙ КАБИНЕТ
+                </div>
+
+                <h1>Мой профиль</h1>
+            </div>
+
+            <div class="profile-panel" id="profilePanel"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+
+        <a class="brand" href="#" data-view="home">
+            Учебные материалы
+        </a>
+
+        <span>
+            Обмен учебными материалами
+        </span>
+
+    </footer>
+
+    <!-- Окно входа и регистрации -->
+    <div
+        class="modal hidden"
+        id="authModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="authTitle"
+    >
+
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <div class="modal-card">
+
+            <button
+                class="modal-close"
+                data-close-modal
+                aria-label="Закрыть"
+            >
+                ×
+            </button>
+
+            <h2 id="authTitle">
+                Вход
+            </h2>
+
+            <form id="authForm">
+
+                <label class="field hidden" id="nameField">
+                    Имя
+
+                    <input
+                        name="name"
+                        autocomplete="name"
+                    >
+                </label>
+
+                <label class="field">
+                    Email
+
+                    <input
+                        name="email"
+                        type="email"
+                        required
+                        autocomplete="email"
+                    >
+                </label>
+
+                <label class="field">
+                    Пароль
+
+                    <input
+                        name="password"
+                        type="password"
+                        required
+                        minlength="8"
+                        autocomplete="current-password"
+                    >
+                </label>
+
+                <p
+                    class="form-message"
+                    id="authMessage"
+                ></p>
+
+                <button
+                    class="primary-button full-width"
+                    id="authSubmit"
+                    type="submit"
+                >
+                    Войти
+                </button>
+
+            </form>
+
+            <button class="switch-auth" id="switchAuth">
+                Нет аккаунта? Зарегистрироваться
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Окно просмотра материала -->
+    <div
+        class="modal hidden"
+        id="materialModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="materialTitle"
+    >
+
+        <div class="modal-backdrop" data-close-material></div>
+
+        <div class="modal-card material-detail">
+
+            <button
+                class="modal-close"
+                data-close-material
+                aria-label="Закрыть"
+            >
+                ×
+            </button>
+
+            <div class="eyebrow" id="detailDiscipline"></div>
+
+            <h2 id="materialTitle">
+                Материал
+            </h2>
+
+            <p class="detail-topic" id="detailTopic"></p>
+
+            <p id="detailDescription"></p>
+
+            <div class="detail-info" id="detailInfo"></div>
+
+            <button
+                class="primary-button full-width"
+                id="downloadMaterial"
+            >
+                Скачать файл
+            </button>
+
+            <p class="form-message" id="detailMessage"></p>
+
+        </div>
+    </div>
+
+    <!-- Уведомления -->
+    <div
+        class="toast"
+        id="toast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <script src="/app.js"></script>
+
+</body>
+</html>

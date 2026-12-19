@@ -1,0 +1,102 @@
+[
+  {
+    "id": "80965f8b-b9b5-47c1-a49c-993a637b05f4",
+    "title": "Проектирование баз данных",
+    "discipline": "Базы данных",
+    "topic": "ER-модели и нормализация",
+    "description": "Учебный материал посвящён проектированию баз данных. Рассматриваются сущности, атрибуты, связи между таблицами, первичные и внешние ключи, а также основные формы нормализации.",
+    "keywords": [
+      "БД",
+      "ER-модель",
+      "SQL",
+      "нормализация",
+      "таблицы"
+    ],
+    "originalName": "uchebny_material_sql.pdf",
+    "storedName": "c0cbcd86-d005-4fbd-8f42-1662872f03e1.pdf",
+    "mimeType": "application/pdf",
+    "size": 79078,
+    "authorId": "feb2a1ec-bcb0-4ad0-b570-c946df648227",
+    "authorName": "Эльвина",
+    "status": "published",
+    "rejectionReason": "",
+    "downloadCount": 0,
+    "createdAt": "2026-12-17T15:28:58.174Z",
+    "reviewedAt": "2026-12-17T15:29:08.149Z"
+  },
+  {
+    "id": "d162320f-eaab-4b9b-8585-ef0cd8ced5c5",
+    "title": "Введение в компьютерные сети",
+    "discipline": "Компьютерные сети",
+    "topic": "Локальные и глобальные сети",
+    "description": "В материале рассматриваются основные виды компьютерных сетей, принципы передачи информации, сетевое оборудование и протоколы TCP/IP. Описаны различия между локальными и глобальными сетями.",
+    "keywords": [
+      "сети",
+      "TCP/IP",
+      "маршрутизатор",
+      "коммутатор",
+      "интернет"
+    ],
+    "originalName": "uchebny_material_sql.pdf",
+    "storedName": "51aee3bd-0925-4b3b-b206-e924a64d6573.pdf",
+    "mimeType": "application/pdf",
+    "size": 79078,
+    "authorId": "feb2a1ec-bcb0-4ad0-b570-c946df648227",
+    "authorName": "Эльвина",
+    "status": "published",
+    "rejectionReason": "",
+    "downloadCount": 1,
+    "createdAt": "2026-12-17T15:16:46.030Z",
+    "reviewedAt": "2026-12-17T15:16:48.830Z"
+  },
+  {
+    "id": "4fd11627-e644-4ccf-844d-57b4e6a6a48d",
+    "title": "Основы программирования на Python",
+    "discipline": "Программирование",
+    "topic": "Переменные, условия и циклы",
+    "description": "Учебный материал знакомит с основами языка Python. Рассматриваются типы данных, объявление переменных, условные операторы if-else и циклы for и while. Приведены примеры простых программ.",
+    "keywords": [
+      "Python",
+      "программирование",
+      "переменные",
+      "циклы",
+      "условия"
+    ],
+    "originalName": "uchebny_material_sql.pdf",
+    "storedName": "ed4ec85d-480c-4b6a-943d-8b55a2393604.pdf",
+    "mimeType": "application/pdf",
+    "size": 79078,
+    "authorId": "feb2a1ec-bcb0-4ad0-b570-c946df648227",
+    "authorName": "Эльвина",
+    "status": "published",
+    "rejectionReason": "",
+    "downloadCount": 0,
+    "createdAt": "2026-12-17T15:16:19.850Z",
+    "reviewedAt": "2026-12-17T15:16:49.232Z"
+  },
+  {
+    "id": "c012178c-ea12-4a0b-bc38-6d63ac3f2109",
+    "title": "Примеры решения задач по базам данных",
+    "discipline": "Информатика",
+    "topic": "Реляционные базы данных и SQL",
+    "description": "Учебный материал содержит примеры создания таблиц, написания SQL-запросов, использования операторов SELECT, INSERT, UPDATE и DELETE. Подходит для повторения и подготовки к практическим занятиям.",
+    "keywords": [
+      "SQL",
+      "базы данных",
+      "таблицы",
+      "запросы",
+      "реляционные модели"
+    ],
+    "originalName": "uchebny_material_sql.pdf",
+    "storedName": "51d246a8-4c47-4d2f-aeda-420719deb1a7.pdf",
+    "mimeType": "application/pdf",
+    "size": 79078,
+    "authorId": "feb2a1ec-bcb0-4ad0-b570-c946df648227",
+    "authorName": "Эльвина",
+    "status": "published",
+    "rejectionReason": "",
+    "downloadCount": 0,
+    "createdAt": "2026-12-17T12:52:12.301Z",
+    "reviewedAt": "2026-12-17T15:15:31.902Z"
+  }
+]
